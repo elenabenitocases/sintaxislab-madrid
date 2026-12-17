@@ -1,0 +1,8 @@
+# Archivos locales externos y sistema
+Nueva gramática de la lengua española _ RAE - ASALE.html
+Nueva gramática de la lengua española _ RAE - ASALE_files/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.log
